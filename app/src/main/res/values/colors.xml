@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#FF5722</color>
+    <color name="colorPrimaryDark">#F75624</color>
+    <color name="colorAccent">#FF9800</color>
+    <color name="list_divider">#33999999</color>
+    <color name="colorGrey">#808080</color>
+    <color name="black">#ff000000</color>
+    <color name="light_cc">#ffcccccc</color>
+    <color name="colorBlack">#FF5722</color>
+    <color name="colorGeneral">#FF5722</color>
+    <color name="colorGray">#FFFFFF</color>
+    <color name="colorHomeSmallText">#FF5722</color>
+
+    <color name="colorSelected">#FF5722</color>
+    <color name="colorText">#FF5722</color>
+    <color name="colorTitle">#FF5722</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="bg_layout">#ebebeb</color>
+    <color name="layout_title">#212121</color>
+    <color name="layout_item_desc">#2a2a2a</color>
+    <color name="fab_color">@color/colorAccent</color>
+    <color name="btn_done_color">#1a73e8</color>
+    <color name="line">@color/colorPrimaryDark</color>
+    <color name="edit_title">@color/colorAccent</color>
+    <color name="delete_tine">#40212121</color>
+    <color name="bg_lock">@color/colorAccent</color>
+</resources>

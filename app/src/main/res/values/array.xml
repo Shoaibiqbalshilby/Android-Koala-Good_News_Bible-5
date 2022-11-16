@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="quotes_array">
+        <item>I am rich</item>
+        <item>Quote 2</item>
+        <item>Quote 3</item>
+    </string-array>
+
+
+
+
+</resources>

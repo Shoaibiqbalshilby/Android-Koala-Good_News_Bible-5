@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:openDrawer="start">
+
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF">
+    <com.google.android.material.appbar.AppBarLayout
+        android:theme="@android:style/Theme.Holo.Light.DarkActionBar"
+        android:id="@+id/appbarlayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:background="@drawable/bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:popupTheme="@style/Theme.AppCompat.Light.NoActionBar" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+    <ListView
+        android:id="@+id/listViewBooks"
+        android:layout_width="fill_parent"
+        android:divider="@color/list_divider"
+        android:paddingLeft="2dp"
+        android:paddingTop="0dp"
+        android:paddingRight="2dp"
+        android:paddingBottom="2dp"
+        android:cacheColorHint="@android:color/transparent"
+        android:dividerHeight="1dp"
+        android:layout_height="fill_parent" />
+
+
+        <RelativeLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:fab="http://schemas.android.com/apk/res-auto"
+            xmlns:tools="http://schemas.android.com/tools"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- Menu Layout is needed for the overlay to work -->
+            <jahirfiquitiva.libs.fabsmenu.FABsMenuLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                fab:fabs_menu_overlayColor="#4d000000"
+                fab:fabs_menu_clickableOverlay="true"
+                tools:layout_behavior="@string/fabs_menu_layout_behavior">
+
+                <!-- FABs Menu is the main view. It will contain all the items FABs and it create the menu fab itself -->
+                <jahirfiquitiva.libs.fabsmenu.FABsMenu
+                    android:id="@+id/fabs_menu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|end"
+                    android:clipChildren="false"
+                    fab:fab_menuMargins="16dp"
+                    fab:fab_moreButtonPlusIcon="@drawable/ic_add"
+                    fab:fab_moreButtonBackgroundColor="@color/colorAccent"
+                    fab:fab_moreButtonRippleColor="@color/colorAccent"
+                    fab:fab_moreButtonSize="normal"
+                    fab:fab_labelsPosition="left"
+                    fab:fab_expandDirection="up">
+
+                    <!-- This is the item that appears at the top of the menu -->
+                    <jahirfiquitiva.libs.fabsmenu.TitleFAB
+                        android:id="@+id/newt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        fab:srcCompat="@drawable/ic_books"
+                        fab:fabSize="normal"
+                        fab:backgroundTint="@color/colorAccent"
+                        fab:rippleColor="@color/colorAccent"
+                        fab:fab_title="New Testament"
+                        fab:fab_title_backgroundColor="@color/colorAccent"
+                        fab:fab_title_textColor="@android:color/white"/>
+
+                    <jahirfiquitiva.libs.fabsmenu.TitleFAB
+                        android:id="@+id/oldt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        fab:srcCompat="@drawable/ic_list"
+                        fab:fab_title="Old Testament"
+                        fab:fab_enableTitleClick="true"
+                        fab:fab_title_textColor="@color/white"
+                        fab:fabSize="normal"
+                        fab:fab_title_backgroundColor="@color/colorAccent"
+                        fab:backgroundTint="@color/colorAccent"
+                        fab:rippleColor="@color/colorAccent"
+
+                        />
+
+                    <jahirfiquitiva.libs.fabsmenu.TitleFAB
+                        android:id="@+id/rate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        fab:srcCompat="@drawable/ic_star"
+                        fab:fab_title="Rate Us"
+                        fab:fab_enableTitleClick="true"
+                        fab:fab_title_textColor="@color/white"
+                        fab:fabSize="normal"
+                        fab:fab_title_backgroundColor="@color/colorAccent"
+                        fab:backgroundTint="@color/colorAccent"
+                        fab:rippleColor="@color/colorAccent"
+                        />
+
+                    <!-- This item will appear just above the menu FAB -->
+                    <jahirfiquitiva.libs.fabsmenu.TitleFAB
+                        android:id="@+id/share"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        fab:srcCompat="@drawable/ic_menu_share"
+                        fab:fab_title="Share"
+                        fab:fab_enableTitleClick="true"
+                        fab:fab_title_textColor="@color/white"
+                        fab:fabSize="normal"
+                        fab:fab_title_backgroundColor="@color/colorAccent"
+                        fab:backgroundTint="@color/colorAccent"
+                        fab:rippleColor="@color/colorAccent"
+                        />
+
+                </jahirfiquitiva.libs.fabsmenu.FABsMenu>
+
+            </jahirfiquitiva.libs.fabsmenu.FABsMenuLayout>
+
+        </RelativeLayout>
+
+
+    </FrameLayout>
+</LinearLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="@color/white"
+        android:fitsSystemWindows="true"
+        app:elevation="16dp"
+        app:headerLayout="@layout/nav_header_main2"
+        app:itemIconTint="@color/black"
+        app:itemTextAppearance="@style/ThemeOverlay.AppCompat.Light"
+        app:itemTextColor="@color/black"
+        app:menu="@menu/activity_main2_drawer"
+        tools:visibility="visible" />
+
+</androidx.drawerlayout.widget.DrawerLayout>
